@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+.vscode/
+detection_log.csv
+yolov8n.pt
