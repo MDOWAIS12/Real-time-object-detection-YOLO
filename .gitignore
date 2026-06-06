@@ -1,5 +1,38 @@
-venv/
+# =====================
+# Python
+# =====================
 __pycache__/
+*.pyc
+
+# =====================
+# Virtual Environment
+# =====================
+venv/
+env/
+
+# =====================
+# VS Code
+# =====================
 .vscode/
-detection_log.csv
+
+# =====================
+# YOLO / ML Models
+# =====================
+runs/
+datasets/
+*.pt
+*.weights
+
+# Specific model (optional)
 yolov8n.pt
+
+# =====================
+# Logs / Outputs
+# =====================
+detection_log.csv
+*.log
+
+# =====================
+# System files
+# =====================
+.DS_Store
